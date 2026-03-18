@@ -1,0 +1,200 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio | Animated Experience</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="canvas" aria-hidden="true">
+    <div class="pulse" style="--i:1"></div>
+    <div class="pulse" style="--i:2"></div>
+    <div class="pulse" style="--i:3"></div>
+    <div class="pulse" style="--i:4"></div>
+  </div>
+
+  <header class="topbar">
+    <a href="#" class="brand">Portfolia</a>
+    <nav class="nav">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button class="mode" aria-label="Toggle dark mode">🌙</button>
+  </header>
+
+  <main class="layout">
+    <section class="hero" id="home">
+      <div class="hero-inner">
+        <p class="headline">Hi, I’m <span class="highlight">Ankit Kumar Yadav</span></p>
+        <p class="subheadline">I build <span class="animated-text" data-text="web apps, delightful UI, and motion experiences" ></span></p>
+        <div class="hero-actions">
+          <a class="button" href="#projects">View Work</a>
+          <a class="button secondary" href="#contact">Let’s Connect</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="panel" id="about">
+      <div class="panel-inner">
+        <h2 class="panel-title">About</h2>
+        <p class="panel-copy">I’m a designer &amp; developer who loves turning ideas into animated experiences that feel fast and fun. This portfolio is built with lightweight HTML, CSS, and a bit of JavaScript for interaction.</p>
+        <div class="stats">
+          <div class="stat">
+            <span class="stat-value">5+</span>
+            <span class="stat-label">Years crafting UI</span>
+          </div>
+          <div class="stat">
+            <span class="stat-value">20+</span>
+            <span class="stat-label">Projects shipped</span>
+          </div>
+          <div class="stat">
+            <span class="stat-value">100%</span>
+            <span class="stat-label">Client satisfaction</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="panel" id="skills">
+      <div class="panel-inner">
+        <h2 class="panel-title">Skills</h2>
+        <p class="panel-copy">A quick look at the tools I use day-to-day, and the platforms I build on.</p>
+        <div class="grid" aria-label="Skills">
+          <article class="card reveal">
+            <div class="card-header">
+              <h3>Node.js</h3>
+              <span class="badge">Backend</span>
+            </div>
+            <p class="card-copy">Building fast APIs, server-side logic, and tooling using Node.js and modern JavaScript.</p>
+            <div class="card-footer">
+              <span class="tag">Express</span>
+              <span class="tag">REST</span>
+              <span class="tag">GraphQL</span>
+            </div>
+          </article>
+
+          <article class="card reveal">
+            <div class="card-header">
+              <h3>Java</h3>
+              <span class="badge">Backend</span>
+            </div>
+            <p class="card-copy">Writing scalable, type-safe systems with Java and JVM-based tools.</p>
+            <div class="card-footer">
+              <span class="tag">Spring</span>
+              <span class="tag">Maven</span>
+              <span class="tag">JUnit</span>
+            </div>
+          </article>
+
+          <article class="card reveal">
+            <div class="card-header">
+              <h3>React</h3>
+              <span class="badge">Frontend</span>
+            </div>
+            <p class="card-copy">Crafting component-driven UIs with React, hooks, and modern state management.</p>
+            <div class="card-footer">
+              <span class="tag">Hooks</span>
+              <span class="tag">Next.js</span>
+              <span class="tag">Tailwind</span>
+            </div>
+          </article>
+
+          <article class="card reveal">
+            <div class="card-header">
+              <h3>DevOps</h3>
+              <span class="badge">Infrastructure</span>
+            </div>
+            <p class="card-copy">Automating deployments, CI/CD workflows, and infrastructure-as-code.</p>
+            <div class="card-footer">
+              <span class="tag">Docker</span>
+              <span class="tag">GitHub Actions</span>
+              <span class="tag">Kubernetes</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="panel" id="projects">
+      <div class="panel-inner">
+        <h2 class="panel-title">Selected Work</h2>
+        <div class="grid" aria-label="Projects">
+          <article class="card reveal">
+            <div class="card-header">
+              <h3>Interactive Dashboard</h3>
+              <span class="badge">Web App</span>
+            </div>
+            <p class="card-copy">A responsive analytics dashboard with micro-interactions, real-time charts, and modular components.</p>
+            <div class="card-footer">
+              <span class="tag">React</span>
+              <span class="tag">D3</span>
+              <span class="tag">CSS</span>
+            </div>
+          </article>
+
+          <article class="card reveal">
+            <div class="card-header">
+              <h3>Animated Landing Page</h3>
+              <span class="badge">UI/UX</span>
+            </div>
+            <p class="card-copy">A storytelling experience with scroll-triggered animations and CsS-driven motion for faster load time.</p>
+            <div class="card-footer">
+              <span class="tag">HTML</span>
+              <span class="tag">CSS</span>
+              <span class="tag">GSAP</span>
+            </div>
+          </article>
+
+          <article class="card reveal">
+            <div class="card-header">
+              <h3>Mobile App Prototype</h3>
+              <span class="badge">Design</span>
+            </div>
+            <p class="card-copy">A high-fidelity prototype with transitions &amp; adaptive layouts built in Figma and exported to web-friendly assets.</p>
+            <div class="card-footer">
+              <span class="tag">Figma</span>
+              <span class="tag">Prototyping</span>
+              <span class="tag">UX</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="panel" id="contact">
+      <div class="panel-inner">
+        <h2 class="panel-title">Let’s talk</h2>
+        <p class="panel-copy">Want to work together or just chat about animation and interface design? Drop a message and I’ll get back to you quickly.</p>
+        <form class="form" action="#" onsubmit="return false;">
+          <div class="field">
+            <label for="name">Name</label>
+            <input id="name" type="text" placeholder="Your name" required />
+          </div>
+          <div class="field">
+            <label for="email">Email</label>
+            <input id="email" type="email" placeholder="you@example.com" required />
+          </div>
+          <div class="field">
+            <label for="message">Message</label>
+            <textarea id="message" rows="4" placeholder="Tell me about your project…" required></textarea>
+          </div>
+          <button class="button" type="submit">Send message</button>
+          <p class="hint" id="response"></p>
+        </form>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <p>Made with 💫 • Built using HTML, CSS, and a touch of JavaScript</p>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
